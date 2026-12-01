@@ -48,7 +48,7 @@ gridsearch.fit(data_tr,label_tr)
 best_model = gridsearch.best_estimator_
 
 # %%
-input = ###
+in
 
 
 # %%
